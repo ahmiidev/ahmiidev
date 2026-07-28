@@ -1,19 +1,27 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00FFFF&center=true&vCenter=true&width=750&lines=Hey+There!+I'm+Ahmed+👋;Frontend+Developer+💻;Building+Responsive+Web+Experiences+⚡;HTML+%7C+CSS+%7C+Tailwind+CSS+🚀;Always+Learning+%26+Improving+🔥" alt="Typing SVG" />
+
+# 👋 Hey, I'm Ahmed
+
+### Aspiring Frontend Developer • Building Responsive & Modern Web Experiences
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Aspiring+Frontend+Developer+💻;Building+Responsive+Websites+⚡;Always+Learning+%26+Growing+🚀" alt="Typing SVG" />
+
 </div>
 
 ---
 
 <div align="center">
-  <a href="https://github.com/ahmiidev?tab=followers">
-    <img src="https://img.shields.io/github/followers/ahmiidev?label=Followers&style=for-the-badge&color=00FFFF&logo=github"/>
-  </a>
 
-  <a href="https://rankistan.dev">
-    <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fahmiidev&style=for-the-badge" alt="Rankistan Badge"/>
-  </a>
+<a href="https://github.com/ahmiidev?tab=followers">
+<img src="https://img.shields.io/github/followers/ahmiidev?label=Followers&style=for-the-badge&color=00FFFF&logo=github"/>
+</a>
 
-  <img src="https://komarev.com/ghpvc/?username=ahmiidev&label=Profile+Views&color=00FFFF&style=for-the-badge"/>
+<a href="https://rankistan.dev">
+<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Frankistan-summary-api.academics-ali.workers.dev%2Fapi%2Fbadge%2Fahmiidev&style=for-the-badge" alt="Rankistan Badge"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=ahmiidev&label=Profile+Views&style=for-the-badge&color=00FFFF"/>
+
 </div>
 
 ---
@@ -33,34 +41,45 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="500"/>
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="500" alt="Coding"/>
 </p>
 
 ---
 
 # 👨‍💻 About Me
 
-Hi! I'm **Ahmed**, a passionate **Frontend Developer** from **Karachi, Pakistan 🇵🇰**.
+I'm **Ahmed**, an aspiring **Frontend Developer** from **Karachi, Pakistan 🇵🇰**.
 
-I enjoy building modern, responsive, and user-friendly websites with clean code and great user experiences.
+I enjoy creating clean, responsive, and user-friendly websites while continuously improving my skills through hands-on learning and real-world practice. My goal is to build fast, accessible, and visually appealing web experiences that provide value to users.
 
-- 🌱 Currently improving my frontend development skills
+- 🌱 Currently learning modern frontend development
 - 🎨 Passionate about responsive UI design
-- ⚡ Love writing clean and maintainable code
-- 🚀 Continuously learning new technologies
-- 🎯 Goal: Become a professional frontend developer
+- ⚡ Focused on clean and maintainable code
+- 📚 Always exploring new technologies
+- 🎯 Working toward becoming a professional Frontend Developer
 
 ---
 
-# 🚀 What I Bring
+# 💼 Core Strengths
 
-| Skill | Description |
-|-------|-------------|
-| 🎨 Responsive Design | Mobile-first layouts that work everywhere |
-| ⚡ Clean Code | Organized and maintainable code |
-| 💻 Frontend Development | Modern websites with HTML, CSS & Tailwind |
-| 📚 Fast Learner | Always improving through practice |
-| 🤝 Team Player | Easy communication and collaboration |
+- 🎨 Responsive & Mobile-First Design
+- ⚡ Clean, Semantic & Maintainable Code
+- 🌐 Cross-Browser Compatible Layouts
+- 📂 Version Control with Git & GitHub
+- 🚀 Fast & Simple Deployment with Vercel
+- 📚 Continuous Learning Mindset
+- 🤝 Team Collaboration & Communication
+
+---
+
+# 📚 Currently Learning
+
+- JavaScript (ES6+)
+- Responsive Web Design
+- CSS Best Practices
+- Performance Optimization
+- Accessibility (WCAG)
+- Modern Frontend Development
 
 ---
 
@@ -69,77 +88,40 @@ I enjoy building modern, responsive, and user-friendly websites with clean code 
 ### 🌐 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://skillicons.dev/icons?i=html,css"/>
 </p>
 
 ### 🎨 Styling
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=bootstrap,tailwind"/>
 </p>
 
 ### 🛠 Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode"/>
 </p>
 
 ---
 
-# 📊 GitHub Analytics
+# 🎯 Goals
 
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahmiidev&show_icons=true&theme=highcontrast&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmiidev&theme=highcontrast&hide_border=true&background=0D1117&ring=00FFFF&fire=00FFFF"/>
-
-</p>
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmiidev&layout=compact&theme=highcontrast&hide_border=true&bg_color=0D1117&title_color=00FFFF"/>
-
-</p>
+- Build modern, responsive websites
+- Strengthen JavaScript fundamentals
+- Learn React and modern frontend tools
+- Contribute to open-source projects
+- Grow into a professional Frontend Engineer
 
 ---
 
-# 📈 Contribution Graph
+# 🌟 My Approach
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmiidev&theme=react-dark&hide_border=true&bg_color=0D1117&color=00FFFF&line=00FFFF&point=00FFFF"/>
-</p>
+> I believe great websites are built through continuous learning, attention to detail, and writing clean, maintainable code. Every project is an opportunity to improve and create better user experiences.
 
 ---
 
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-# 💡 Mindset
-
-- 🚀 Learning something new every day
-- 💻 Building practical frontend projects
-- 📚 Improving problem-solving skills
-- ✨ Writing clean and readable code
-- 🎯 Focused on continuous growth
-
----
-
-# 🎉 Fun Facts
-
-- 🌙 I enjoy coding late at night
-- ☕ Coffee makes debugging easier
-- 🎧 Lo-fi music helps me stay focused
-- 💡 I love turning ideas into websites
-
----
-
-# 📬 Connect With Me
+# 📬 Let's Connect
 
 <p align="center">
 
@@ -157,8 +139,10 @@ I enjoy building modern, responsive, and user-friendly websites with clean code 
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💙 Thanks for visiting my profile!
 
-*"Keep learning, keep building, and never stop improving."* 🚀
+*"Code. Learn. Improve. Repeat."*
+
+⭐ **If you like my work, consider following me and connecting on LinkedIn.**
 
 </div>
